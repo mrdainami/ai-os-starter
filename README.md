@@ -52,7 +52,7 @@ Or hit **Code → Download ZIP** and unzip it. Then open that folder in your IDE
 Open your AI tool **inside this folder** (this is the one rule, see below), then type:
 
 ```
-build-os
+/build-os
 ```
 
 It interviews you, works out what your OS needs, sets everything up in the right place, builds your first skill, and tests it with you. You answer in plain language. You do not need to understand the folders.
@@ -60,7 +60,7 @@ It interviews you, works out what your OS needs, sets everything up in the right
 ### 5. See it as a workspace (optional)
 
 ```
-obsidian-view
+/obsidian-view
 ```
 
 This turns your OS into a clean, clickable workspace in [Obsidian](https://obsidian.md) (a free app): a dashboard, and a board where it makes sense. Your OS works fine without it. This is just the nice visual layer.
