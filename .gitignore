@@ -1,0 +1,6 @@
+# Secrets — never commit these
+.env.local
+.env.*.local
+
+# OS noise
+.DS_Store
